@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Find Maximum in Array</title>
+</head>
+<body>
+  <h2>Find Maximum Number in Array</h2>
+  <p>Array: [10, 25, 3, 7, 89, 14]</p>
+  <button onclick="findMax()">Find Max</button>
+  <p id="result"></p>
+
+  <script>
+    const arr = [10, 25, 3, 7, 89, 14];
+
+    function findMax() {
+      let max = arr[0];
+      for (let i = 1; i < arr.length; i++) {
+        if (arr[i] > max) {
+          max = arr[i];
+        }
+      }
+      document.getElementById("result").textContent = "Maximum number is: " + max;
+    }
+  </script>
+</body>
+</html>
